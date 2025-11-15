@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Calculator</title>
+    <style>
+      .number-button {
+        background-color: rgb(90, 89, 89);
+        color: white;
+        border-radius: 60px;
+        border: none;
+        width: 100px;
+        height: 50px;
+        font-size: 24px;
+        font-family: Calibri;
+        font-weight: bold;
+      }
+      .symbol-button {
+        background-color: orange;
+        color: white;
+        border: none;
+        border-radius: 60px;
+        width: 100px;
+        height: 50px;
+        font-size: 24px;
+        font-family: Calibri;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += '1';
+      console.log(calculation);
+      "
+      >
+        1
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += '2';
+      console.log(calculation);
+    "
+      >
+        2
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += '3';
+      console.log(calculation);
+    "
+      >
+        3
+      </button>
+
+      <button
+        class="symbol-button"
+        onclick="
+    calculation = calculation += ' + ';
+      console.log(calculation);
+    "
+      >
+        +
+      </button>
+    </p>
+
+    <p>
+      <!-- <button
+        onclick="
+    eval(calculation);
+    calculation=eval(calculation);
+    console.log(calculation);
+     "
+      >
+        =
+      </button> -->
+
+      <button
+        class="number-button"
+        onclick="
+     calculation = calculation += '4';
+      console.log(calculation);
+    "
+      >
+        4
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += '5';
+      console.log(calculation);
+    "
+      >
+        5
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += '6';
+      console.log(calculation);
+    "
+      >
+        6
+      </button>
+
+      <button
+        class="symbol-button"
+        onclick="
+    calculation = calculation += ' - ';
+      console.log(calculation);
+    "
+      >
+        -
+      </button>
+    </p>
+
+    <p>
+      <button
+        class="number-button"
+        onclick="
+       calculation = calculation += '7';
+      console.log(calculation);
+      "
+      >
+        7
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+       calculation = calculation += '8';
+      console.log(calculation);
+      "
+      >
+        8
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+       calculation = calculation += '9';
+      console.log(calculation);
+      "
+      >
+        9
+      </button>
+
+      <button
+        class="symbol-button"
+        onclick="
+    calculation = calculation += ' * ';
+      console.log(calculation);
+    "
+      >
+        *
+      </button>
+    </p>
+
+    <p>
+      <button
+        class="number-button"
+        onclick="
+       calculation = calculation += '0';
+      console.log(calculation);
+      "
+      >
+        0
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+    calculation = calculation += ' . ';
+      console.log(calculation);
+    "
+      >
+        .
+      </button>
+
+      <button
+        class="number-button"
+        onclick="
+calculation = eval(calculation);
+console.log(calculation);
+"
+      >
+        =
+      </button>
+
+      <button
+        class="symbol-button"
+        onclick="
+calculation = calculation += ' / ';
+      console.log(calculation);
+"
+      >
+        /
+      </button>
+    </p>
+
+    <p>
+      <button
+        class="number-button"
+        onclick="
+        calculation =''
+        console.log(Cleared);
+        "
+      >
+        Clear
+      </button>
+    </p>
+
+    <script>
+      let calculation = "";
+    </script>
+  </body>
+</html>
